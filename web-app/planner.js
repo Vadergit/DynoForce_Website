@@ -135,7 +135,7 @@ window.plannerEnglish = {
   "Erholung im Intervall": "Interval recovery",
   "3 s": "3 s",
   "Alle Blöcke für Griffkraft": "All blocks for Grip strength",
-  "DynoGrip · 7 Blöcke": "DynoGrip · 7 blocks",
+  "Beispieltraining · DynoGrip · 7 Blöcke": "Sample workout · DynoGrip · 7 blocks",
   Griffkraft: "Grip strength",
   "Halte mit jeder Hand 20 kg für zehn Sekunden. Danach wechselst du von gleichmässigem Druck zu acht kurzen Wiederholungen. Zum Schluss folgen vier Intervalle mit dem DynoGrip.":
     "Hold 20 kg for ten seconds with each hand. Switch from steady pressure to eight short squeezes, then finish with four DynoGrip intervals.",
@@ -148,7 +148,7 @@ window.plannerEnglish = {
   Seitstütz: "Side plank",
   "20 s je Seite": "20 s per side",
   "Alle Blöcke für Kraft & Körperspannung": "All blocks for Strength & core",
-  "Ohne Gerät · 9 Blöcke": "Without device · 9 blocks",
+  "Beispieltraining · Ohne Gerät · 9 Blöcke": "Sample workout · Without device · 9 blocks",
   "Kraft & Körperspannung": "Strength & core",
   "Starte mit Schulterkreisen. Für Klimmzüge, Dips und Beinheben zählst du die Wiederholungen. Beim Unterarmstütz und beim Seitstütz übernimmt der Timer.":
     "Start with shoulder circles. Count reps for pull-ups, dips and leg raises, then use the timer for the plank and side planks.",
@@ -157,12 +157,12 @@ window.plannerEnglish = {
   "4 Pausen": "4 rest blocks",
   "2 min 45 s": "2 min 45 s",
   "Alle Blöcke für Bouldern & Kraft": "All blocks for Bouldering & strength",
-  "Kombiniert · 12 Blöcke": "Combined · 12 blocks",
+  "Beispieltraining · Kombiniert · 12 Blöcke": "Sample workout · Combined · 12 blocks",
   "Bouldern & Kraft": "Bouldering & strength",
   "Nach dem Aufwärmen misst du beide Hände einzeln. Dann folgen vier Runden am DynoGrip mit je sieben Sekunden Druck und drei Sekunden Pause. Leg den DynoGrip zur Seite und mach direkt mit Klimmzügen und Dips weiter.":
     "After warming up, measure each hand separately. Do four rounds on the DynoGrip, squeezing for seven seconds and resting for three. Then put the DynoGrip aside and move on to pull-ups and dips.",
-  "Vergleiche drei Workouts mit dem DynoGrip, mit dem eigenen Körpergewicht oder mit beidem.":
-    "Compare three workouts using the DynoGrip, your own body weight or both.",
+  "So könnten deine Trainings aussehen. Übungen, Reihenfolge, Intensität und Pausen legst du selbst fest.":
+    "Here are three sample workouts. You choose the exercises, their order, the intensity and the rest periods.",
   "Von der ersten Messung bis zum letzten Satz bestimmst du die Reihenfolge. Jede Übung und jede Pause hat ihren eigenen Block.":
     "Set the order from the first measurement to the final set. Each exercise and rest gets its own block.",
   "In der Boulderhalle findest du acht Workouts, vom Aufwärmen bis zum Ausklang. Dupliziere «Bouldern & Kraft», um für die nächste Einheit nur die Intervalle zu ändern.":
@@ -192,14 +192,10 @@ window.plannerEnglish = {
   "Einstellungen für das Halten": "Hold settings",
   Trainingsübersicht: "Workout library",
   "Vergrössern ↗": "Enlarge ↗",
-  "DynoForce Web und App": "DynoForce web and app",
-  "Wo finde ich meinen Plan?": "Where can I find my workout?",
-  "Am Computer": "On your computer",
+  "DynoForce Web App": "DynoForce Web App",
+  "Wo finde ich den Trainingsplaner?": "Where can I find the workout planner?",
   "Gehe in DynoForce Web zu «Mein Bereich» und wähle «Trainingsplaner». Dort kannst du deine Workouts erstellen, bearbeiten und speichern.":
     "In DynoForce Web, open “My area” and select “Workout planner” to create, edit and save workouts.",
-  "Auf dem Smartphone": "On your phone",
-  "Melde dich in der DynoForce App mit demselben Konto an. Mit aktivierter Synchronisierung findest du das gespeicherte Workout unter «Training» in der gewählten Kategorie.":
-    "Sign in to the DynoForce app with the same account. With sync enabled, open Training and go to the category where you saved the workout.",
   "Zu meinem Bereich": "Go to my area",
   "Schliessen ×": "Close ×",
   "Bouldern & Kraft im Webeditor mit zwölf Trainingsblöcken":
