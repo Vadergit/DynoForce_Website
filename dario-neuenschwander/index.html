@@ -252,6 +252,7 @@
     ]
   }
   </script>
+<link rel="stylesheet" href="../integration.css?v=20261221-en1" />
 </head>
 <body>
 
@@ -264,6 +265,7 @@
     <nav class="nav-links" aria-label="Main navigation">
       <a href="/produkte.html">Products</a>
       <a href="/app.html">App</a>
+      <a href="../web-app/" class="planner-nav"><span data-no-auto-translate>Web App</span></a>
       <a href="/about.html">About</a>
       <a href="/contact.html">Contact</a>
     </nav>
@@ -280,11 +282,12 @@
       <h1><span>Dario</span><span>Neuenschwander</span></h1>
       <p class="profile-deck">Swiss product developer, entrepreneur, professional 3D RC helicopter pilot, founder of DynoForce, co-founder of Tron Helicopters and winner of the 2017 FAI Drone Racing World Cup.</p>
       <ul class="profile-facts" aria-label="Key roles and achievement">
-        <li>Founder &amp; developer of <a href="https://dynoforce.ch/">DynoForce</a></li>
+        <li>Founder &amp; developer of <a href="../index.html">DynoForce</a></li>
         <li>Co-founder of <a href="https://tronhelicopters.com/" rel="external">Tron Helicopters</a></li>
         <li>Professional 3D RC helicopter pilot</li>
         <li><a href="https://www.fai.org/news/swiss-pilot-dario-neuenschwander-wins-fai-drone-racing-world-cup-title-2017" rel="external">2017 FAI Drone Racing World Cup winner</a></li>
       </ul>
+      <button type="button" class="btn" id="profile-language" hidden>Show German translations</button>
     </div>
   </section>
 
@@ -323,7 +326,7 @@
         <div class="profile-card-kicker">Founder &amp; developer</div>
         <h3>DynoForce</h3>
         <p>A connected force-measurement and training platform combining mobile software, embedded electronics, sensor technology and mechanical product design.</p>
-        <a class="link-arrow" href="https://dynoforce.ch/">Explore DynoForce →</a>
+        <a class="link-arrow" href="../index.html">Explore DynoForce →</a>
       </article>
       <article class="profile-card">
         <div class="profile-card-kicker">Co-founder</div>
@@ -483,7 +486,7 @@
     </article>
   </section>
 
-  <section class="section compact container">
+  <section class="section compact container" lang="de-CH">
     <div class="profile-layout profile-layout-de">
       <article class="profile-main">
         <div class="eyebrow">Kurzbiografie auf Deutsch</div>
@@ -565,6 +568,7 @@
         <a href="/index.html">Home</a>
         <a href="/produkte.html">Products</a>
         <a href="/app.html">App</a>
+      <a href="../web-app/" class="planner-nav"><span data-no-auto-translate>Web App</span></a>
         <a href="/about.html">About</a>
         <a href="/contact.html">Contact</a>
       </div>
@@ -572,5 +576,17 @@
   </div>
 </footer>
 
+<script>
+  const toggle = document.getElementById("profile-language");
+  const translations = document.querySelectorAll('main [lang="de-CH"]');
+  function showGerman(show) {
+    translations.forEach(node => node.hidden = !show);
+    toggle.setAttribute("aria-expanded", String(show));
+    toggle.textContent = show ? "Hide German translations" : "Show German translations";
+  }
+  showGerman((localStorage.getItem("dynoforce-lang") || navigator.language).startsWith("de"));
+  toggle.hidden = false;
+  toggle.onclick = () => showGerman(toggle.getAttribute("aria-expanded") !== "true");
+</script>
 </body>
 </html>

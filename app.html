@@ -8,8 +8,9 @@
   <link rel="stylesheet" href="styles.css?v=20261016-video-edge-fix" />
   <link rel="icon" href="favicon.png" type="image/png" />
   <link rel="shortcut icon" href="favicon.png" type="image/png" />
+<link rel="stylesheet" href="integration.css?v=20261221-en1" />
 </head>
-<body>
+<body class="mobile-app-page">
 
 <header class="site-header">
   <div class="container nav">
@@ -20,6 +21,7 @@
     <nav class="nav-links" aria-label="Hauptnavigation">
       <a href="produkte.html" data-i18n="nav.products">Produkte</a>
       <a href="app.html" class="active" data-i18n="nav.app">App</a>
+      <a href="web-app/" class="planner-nav"><span data-no-auto-translate>Web App</span></a>
       <a href="about.html" data-i18n="nav.about">About</a>
       <a href="contact.html" data-i18n="nav.contact">Kontakt</a>
     </nav>
@@ -66,14 +68,7 @@
     />
   </a>
 
-  <a
-    class="web-app-link"
-    href="https://dynoforce.web.app"
-    target="_blank"
-    rel="noopener noreferrer"
-  >
-    Web App öffnen
-  </a>
+  <a class="web-app-link" href="web-app/" data-i18n="web.discover">Web App entdecken</a>
 </div>
   </div>
   <div class="hero-phone-strip app-hero-phone-strip">
@@ -86,6 +81,19 @@
   </div>
 </section>
 
+<section class="section container" id="planen">
+<div class="showcase planner-intro">
+<div class="showcase-copy"><div class="eyebrow"><span data-i18n="nav.planner">Trainingsplaner</span></div><h2 data-i18n="planner.title">Am PC planen. In der App trainieren.</h2><p class="copy" data-i18n="planner.intro">Kombiniere Griffkraftmessungen mit Klimmzügen, Halteübungen und Pausen. Im Blockeditor legst du den Ablauf fest – mit DynoGrip, ohne Gerät oder beides in einem Training.</p><a class="link-arrow" href="web-app/#beispiele" data-i18n="planner.link">Trainingsplaner entdecken →</a></div>
+<a class="hardware" href="web-app/#beispiele" aria-label="Trainingsplaner">
+<div class="laptop"><img src="web-app/bloecke.png" alt="Blockeditor" /></div><div class="deck"></div>
+<div class="phone"><img src="web-app/plan2.png" alt="App" /></div></a></div></section>
+<script>
+function updatePlannerPreview(){
+ const lang=document.documentElement.lang==="en"?"-en":"";
+ for(const img of document.querySelectorAll(".planner-intro img"))img.src=img.src.replace(/(-en)?\.png$/,lang+".png");
+}
+new MutationObserver(updatePlannerPreview).observe(document.documentElement,{attributeFilter:["lang"]});
+</script>
 <section class="section container video-section" aria-labelledby="app-video-title">
   <div class="section-head">
     <h2 id="app-video-title">DynoGrip – Level up.</h2>
@@ -111,7 +119,7 @@
   </div>
 </section>
 
-<section class="section container">
+<section class="section container" id="training">
   <div class="section-head">
     <h2>Direkte Rückmeldung und strukturierte Trainingssteuerung.</h2>
     <p>
@@ -119,8 +127,8 @@
       wiederholbare Abläufe und geführten Einheiten mit klaren Zielvorgaben.
     </p>
   </div>
-  <!-- *** ANGEPASSTER CONTAINER FÜR DAS 2x2 GRID *** -->
-  <div class="grid-2"> 
+  
+  <div class="grid-2 core-grid"> 
     
     <!-- 1. Umfassende Auswertung -->
     <div class="visual-card image-fit">
@@ -169,7 +177,7 @@
       So entstehen spielerische Anwendungen, die Motivation und Training sinnvoll verbinden.
     </p>
   </div>
-  <div class="grid-2">
+  <div class="grid-2 games-grid">
     <div class="visual-card image-fit">
       <img src="images/app-games.png" alt="Spieleübersicht der DynoForce App mit SkyBounce, Bridge Run, Feather Fury und Hungry Chameleon" />
       <div class="copy-wrap">
@@ -187,18 +195,15 @@
   </div>
 </section>
 
-<section class="section container">
+<section class="section container" id="verlauf">
   <div class="showcase">
     <div class="showcase-grid">
       <div class="showcase-image"><img src="images/app-log-day.png" alt="Tagesansicht der Logdaten mit einzelnen Sessions und Tags" /></div>
       <div class="showcase-copy">
         <div>
           <div class="eyebrow">Logviewer und Verlauf</div>
-          <h2>Analyse mit nachvollziehbarem Kontext.</h2>
-          <p class="copy">
-            Die Auswertung endet nicht bei einzelnen Messwerten. Kalenderansicht, Tagesansicht und weitere Verlaufsdaten
-            helfen dabei, Nutzung, Training und Entwicklung über längere Zeiträume sinnvoll einzuordnen.
-          </p>
+          <h2 data-i18n="log.0">Dein Training im Verlauf.</h2>
+          <p class="copy" data-i18n="log.1">Im Log der App findest du jede Einheit. Im Analyse Studio der Web App vergleichst du deine synchronisierten Trainings über Wochen und Monate.</p>
         </div>
         <div class="stack">
           <div>
@@ -210,8 +215,9 @@
             <p>Zeigt einzelne Einträge mit Tags wie Grip, Pull, Push oder Spiel und macht die reale Nutzung nachvollziehbar.</p>
           </div>
           <div>
-            <strong>Langfristige Auswertung</strong>
-            <p>In Verbindung mit Web-Dashboard und weiteren Auswertungen entsteht ein System, das nicht bei der Live-Messung endet.</p>
+            <strong data-i18n="log.2">Analyse Studio</strong>
+            <p data-i18n="log.3">Stell dein Dashboard selbst zusammen und verfolge zum Beispiel, wie sich die Griffkraft deiner linken und rechten Hand entwickelt.</p>
+            <a class="link-arrow" href="web-app/#analyse" data-i18n="log.4">Beispiel-Dashboard ansehen →</a>
           </div>
         </div>
       </div>
@@ -226,7 +232,7 @@
       <div class="copy-wrap">
         <h3>Persönliches Dashboard</h3>
         <p class="caption">Das Dashboard zeigt Kennzahlen, Fortschritt und Trainingsverlauf in einer langfristigen Perspektive.</p>
-        <a class="link-arrow" href="https://dynoforce.web.app" target="_blank" rel="noreferrer noopener">Zum persönlichen Dashboard →</a>
+        <a class="link-arrow" href="web-app/#analyse">Analyse Studio entdecken →</a>
       </div>
     </div>
     <div class="visual-card">
@@ -234,7 +240,7 @@
       <div class="copy-wrap">
         <h3>Optionale Online-Funktionen</h3>
         <p class="caption">Wer möchte, kann die Plattform um Web-Auswertung, Ranglisten und weitere Online-Funktionen ergänzen.</p>
-        <a class="link-arrow" href="https://dynoforce.web.app" target="_blank" rel="noreferrer noopener">Zur Web-Auswertung →</a>
+        <a class="link-arrow" href="web-app/#mehr">Weitere Web-Funktionen →</a>
       </div>
     </div>
   </div>
@@ -252,6 +258,7 @@
       <div class="footer-title" data-i18n="footer.platform">Plattform</div>
       <div class="footer-list">
         <a href="app.html" data-i18n="nav.app">App</a>
+      <a href="web-app/" class="planner-nav"><span data-no-auto-translate>Web App</span></a>
         <a href="https://apps.apple.com/ch/app/dynoforce/id6759002748" target="_blank" rel="noreferrer noopener">App Store</a>
         <a href="https://play.google.com/store/apps/details?id=com.dynoforce.app" target="_blank" rel="noreferrer noopener">Google Play</a>
         <a href="https://dynoforce.web.app/leaderboard" target="_blank" rel="noreferrer noopener">Web App / Leaderboard</a>
@@ -273,6 +280,6 @@
   </div>
 </footer >
 
-<script src="script.js"></script>
+<script src="script.js?v=20261221-en1"></script>
 </body >
 </html >

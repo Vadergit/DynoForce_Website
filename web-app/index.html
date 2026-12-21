@@ -1,0 +1,566 @@
+<!doctype html>
+<html lang="de-CH">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DynoForce Web App | Trainingsplaner und Analyse Studio</title>
+    <meta
+      name="description"
+      content="Entdecke Trainingsplaner, Analyse Studio, Ranglisten und Kletterrechner in der DynoForce Web App."
+    />
+    <link rel="stylesheet" href="../styles.css?v=20261016-video-edge-fix" />
+    <link rel="icon" href="../favicon.png" type="image/png" />
+    <link rel="shortcut icon" href="../favicon.png" type="image/png" />
+    <link rel="stylesheet" href="planner.css?v=20261221-en1" />
+    <link rel="stylesheet" href="../integration.css?v=20261221-en1" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav">
+        <a class="brand" href="../index.html" aria-label="DynoForce Startseite">
+          <div class="brand-mark"></div>
+          <span>DynoForce</span>
+        </a>
+        <nav class="nav-links" aria-label="Hauptnavigation">
+          <a href="../produkte.html" data-i18n="nav.products">Produkte</a>
+          <a href="../app.html" data-i18n="nav.app">App</a>
+          <a href="../web-app/" class="planner-nav active" aria-current="page"
+            ><span data-no-auto-translate>Web App</span></a
+          >
+          <a href="../about.html" data-i18n="nav.about">About</a>
+          <a href="../contact.html" data-i18n="nav.contact">Kontakt</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="planner">
+      <section class="hero container">
+        <div class="eyebrow" data-no-auto-translate>DynoForce Web App</div>
+        <h1>Training planen.<br />Fortschritt verstehen.</h1>
+        <p class="lead">
+          Stell am Computer dein Workout zusammen, trainiere mit der App und
+          vergleiche im Analyse Studio, wie sich deine Kraft und Ausdauer
+          entwickeln.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#beispiele">Trainingsplaner</a>
+          <a class="btn btn-secondary" href="#analyse">Analyse Studio</a>
+          <a class="link-arrow" href="#mehr">Weitere Funktionen ↓</a>
+        </div>
+        <div class="hardware">
+          <div class="laptop">
+            <img
+              src="bloecke.png"
+              alt="Bouldern &amp; Kraft im Webeditor mit zwölf Trainingsblöcken"
+              width="1980"
+              height="1230"
+              style="height: auto"
+            />
+          </div>
+          <div class="deck"></div>
+          <div class="phone">
+            <img
+              src="plan2.png"
+              alt="App-Vorschau desselben Workouts mit zwölf Blöcken"
+            />
+          </div>
+        </div>
+      </section>
+      <section class="section container" id="beispiele">
+        <div class="section-head">
+          <div class="eyebrow">Trainingsplaner</div>
+          <h2>Mit Gerät, ohne Gerät<br />oder beides zusammen.</h2>
+          <p>
+            Vergleiche drei Workouts mit dem DynoGrip, mit dem eigenen
+            Körpergewicht oder mit beidem.
+          </p>
+        </div>
+        <div class="modes" role="group" aria-label="Trainingsbeispiele">
+          <button class="choice" aria-pressed="false" aria-controls="grip">
+            Mit Gerät
+          </button>
+          <button class="choice" aria-pressed="false" aria-controls="body">
+            Ohne Gerät
+          </button>
+          <button class="choice" aria-pressed="true" aria-controls="mix">
+            Kombiniert
+          </button>
+        </div>
+        <div aria-live="polite">
+          <article class="showcase example" hidden id="grip">
+            <div class="explain">
+              <div class="eyebrow">DynoGrip · 7 Blöcke</div>
+              <h3>Griffkraft</h3>
+              <p class="copy">
+                Halte mit jeder Hand 20 kg für zehn Sekunden. Danach wechselst
+                du von gleichmässigem Druck zu acht kurzen Wiederholungen. Zum
+                Schluss folgen vier Intervalle mit dem DynoGrip.
+              </p>
+              <ul class="recipe">
+                <li>Links und rechts <span>20 kg · 10 s je Hand</span></li>
+                <li>Wiederholungen <span>8 × 12 kg</span></li>
+                <li>Intervalle <span>4 × 7 s · 15 kg</span></li>
+                <li>Erholung im Intervall <span>3 s</span></li>
+              </ul>
+            </div>
+            <figure class="visual">
+              <div class="phone sample-phone">
+                <div
+                  class="screen"
+                  tabindex="0"
+                  role="region"
+                  aria-label="Trainingsablauf"
+                >
+                  <img src="plan0.png" alt="Alle Blöcke für Griffkraft" />
+                </div>
+              </div>
+            </figure>
+          </article>
+          <article class="showcase example" hidden id="body">
+            <div class="explain">
+              <div class="eyebrow">Ohne Gerät · 9 Blöcke</div>
+              <h3>Kraft &amp; Körperspannung</h3>
+              <p class="copy">
+                Starte mit Schulterkreisen. Für Klimmzüge, Dips und Beinheben
+                zählst du die Wiederholungen. Beim Unterarmstütz und beim
+                Seitstütz übernimmt der Timer.
+              </p>
+              <ul class="recipe">
+                <li>Aufwärmen <span>45 s Schulterkreisen</span></li>
+                <li>Oberkörper <span>8 Klimmzüge · 10 Dips</span></li>
+                <li>Rumpf <span>12 × Beinheben · 30 s Plank</span></li>
+                <li>Seitstütz <span>20 s je Seite</span></li>
+              </ul>
+            </div>
+            <figure class="visual">
+              <div class="phone sample-phone">
+                <div
+                  class="screen"
+                  tabindex="0"
+                  role="region"
+                  aria-label="Trainingsablauf"
+                >
+                  <img
+                    src="plan1.png"
+                    alt="Alle Blöcke für Kraft &amp; Körperspannung"
+                  />
+                </div>
+              </div>
+            </figure>
+          </article>
+          <article class="showcase example" id="mix">
+            <div class="explain">
+              <div class="eyebrow">Kombiniert · 12 Blöcke</div>
+              <h3>Bouldern &amp; Kraft</h3>
+              <p class="copy">
+                Nach dem Aufwärmen misst du beide Hände einzeln. Dann folgen
+                vier Runden am DynoGrip mit je sieben Sekunden Druck und drei
+                Sekunden Pause. Leg den DynoGrip zur Seite und mach direkt mit
+                Klimmzügen und Dips weiter.
+              </p>
+              <ul class="recipe">
+                <li>Aufwärmen <span>45 s Schulterkreisen</span></li>
+                <li>Halten <span>20 kg · 10 s je Hand</span></li>
+                <li>Intervalle <span>4 × 7 s · 15 kg</span></li>
+                <li>Oberkörper <span>8 Klimmzüge · 10 Dips</span></li>
+                <li>Rumpf <span>30 s Plank · 12 × Beinheben</span></li>
+                <li>4 Pausen <span>2 min 45 s</span></li>
+              </ul>
+            </div>
+            <figure class="visual">
+              <div class="phone sample-phone">
+                <div
+                  class="screen"
+                  tabindex="0"
+                  role="region"
+                  aria-label="Trainingsablauf"
+                >
+                  <img
+                    src="plan2.png"
+                    alt="Alle Blöcke für Bouldern &amp; Kraft"
+                  />
+                </div>
+              </div>
+            </figure>
+          </article>
+        </div>
+      </section>
+      <section class="section container" id="editor">
+        <div class="section-head">
+          <div class="eyebrow">Der Blockeditor</div>
+          <h2>So entsteht dein Workout.</h2>
+          <p>
+            Von der ersten Messung bis zum letzten Satz bestimmst du die
+            Reihenfolge. Jede Übung und jede Pause hat ihren eigenen Block.
+          </p>
+        </div>
+        <div class="gallery">
+          <div class="steps">
+            <button class="step" aria-pressed="true">
+              <strong>Übungen kombinieren</strong
+              ><span
+                >Du hast die Klimmzüge schon in einem anderen Workout
+                eingerichtet? Übernimm sie aus der Liste links und ziehe den
+                Block an die passende Stelle.</span
+              >
+            </button>
+            <button class="step" aria-pressed="false">
+              <strong>Werte anpassen</strong
+              ><span
+                >Wähle beim Halten die Hand, die Kraftschwelle und die Dauer.
+                Bei Klimmzügen gibst du die Wiederholungen an. Rechts siehst du,
+                wie sich der Ablauf in der App verändert.</span
+              >
+            </button>
+            <button class="step" aria-pressed="false">
+              <strong>Trainings ordnen</strong
+              ><span
+                >In der Boulderhalle findest du acht Workouts, vom Aufwärmen bis
+                zum Ausklang. Dupliziere «Bouldern &amp; Kraft», um für die
+                nächste Einheit nur die Intervalle zu ändern.</span
+              >
+            </button>
+          </div>
+          <div>
+            <button class="frame" aria-label="Bild vergrössern">
+              <img
+                id="shot"
+                src="bloecke.png"
+                alt="Reihenfolge der zwölf Blöcke im Webeditor"
+              />
+            </button>
+            <div class="cap">
+              <span class="shotname">Ablauf im Blockeditor</span
+              ><span class="shotname" hidden>Einstellungen für das Halten</span
+              ><span class="shotname" hidden>Trainingsübersicht</span
+              ><button id="expand">Vergrössern ↗</button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="closing section container" id="app">
+        <div class="showcase">
+          <div class="showcase-image">
+            <img
+              src="app-training.png"
+              width="1206"
+              height="2622"
+              loading="lazy"
+              alt="Der Bereich Training in der DynoForce App"
+            />
+          </div>
+          <div class="showcase-copy">
+            <div class="eyebrow">DynoForce Web und App</div>
+            <h2>Wo finde ich meinen Plan?</h2>
+            <p class="copy">
+              <strong>Am Computer</strong><br />Gehe in DynoForce Web zu «Mein
+              Bereich» und wähle «Trainingsplaner». Dort kannst du deine
+              Workouts erstellen, bearbeiten und speichern.
+            </p>
+            <p class="copy">
+              <strong>Auf dem Smartphone</strong><br />Melde dich in der
+              DynoForce App mit demselben Konto an. Mit aktivierter
+              Synchronisierung findest du das gespeicherte Workout unter
+              «Training» in der gewählten Kategorie.
+            </p>
+            <a
+              class="btn btn-primary"
+              href="https://dynoforce.web.app/profile"
+              target="_blank"
+              rel="noopener"
+              >Zu meinem Bereich</a
+            >
+          </div>
+        </div>
+      </section>
+      <section class="section container" id="analyse">
+        <div class="section-head">
+          <div class="eyebrow">Analyse Studio</div>
+          <h2>Dein Dashboard, deine Kennzahlen.</h2>
+          <p>
+            Wähle aus, was du sehen möchtest – von der Griffkraft am DynoGrip
+            bis zu Wiederholungen und Haltezeiten ohne Gerät. Verschiebe die
+            Kacheln, passe ihre Grösse an und blende alles andere aus.
+          </p>
+        </div>
+        <div class="studio-view" id="studio-dashboard">
+          <header>
+            <h3>Griffkraft & Ausdauer</h3>
+            <span>22. Nov. – 21. Dez. 2026 · 30 Tage</span>
+          </header>
+          <div class="readings">
+            <div style="--ink: #55dbad">
+              <h4>Trainingseinheiten</h4>
+              <strong>20</strong><span>an 20 von 30 Tagen</span>
+              <div class="session-dots" aria-hidden="true">
+                <i></i><i></i><i class="rest"></i><i></i><i></i
+                ><i class="rest"></i><i></i><i></i><i class="rest"></i><i></i
+                ><i></i><i class="rest"></i><i></i><i></i><i></i
+                ><i class="rest"></i><i></i><i></i><i class="rest"></i><i></i
+                ><i></i><i class="rest"></i><i></i><i></i><i class="rest"></i
+                ><i></i><i></i><i class="rest"></i><i></i><i class="rest"></i>
+              </div>
+            </div>
+            <div style="--ink: #b298ff">
+              <h4>Trainingszeit gesamt</h4>
+              <strong>5 <small>h</small></strong
+              ><span>Ø 15 min pro Training</span>
+              <svg
+                viewBox="-5 0 300 56"
+                preserveAspectRatio="none"
+                aria-hidden="true"
+              >
+                <defs>
+                  <linearGradient id="total" x2="0" y2="1">
+                    <stop stop-color="currentColor" stop-opacity=".4" />
+                    <stop
+                      offset="1"
+                      stop-color="currentColor"
+                      stop-opacity="0"
+                    />
+                  </linearGradient>
+                </defs>
+                <polygon
+                  fill="url(#total)"
+                  points="0,56 0,50.1 10,47.8 20,47.8 30,45.3 40,42.4 50,42.4 60,40.5 70,38.2 80,38.2 90,35.7 100,32.8 110,32.8 120,30.9 130,28.6 140,26.1 150,26.1 160,23.2 170,21.3 180,21.3 190,19.0 200,16.5 210,16.5 220,13.6 230,11.7 240,11.7 250,9.4 260,6.9 270,6.9 280,4.0 290,4.0 290,56"
+                />
+                <polyline
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="3"
+                  stroke-linejoin="round"
+                  points="0,50.1 10,47.8 20,47.8 30,45.3 40,42.4 50,42.4 60,40.5 70,38.2 80,38.2 90,35.7 100,32.8 110,32.8 120,30.9 130,28.6 140,26.1 150,26.1 160,23.2 170,21.3 180,21.3 190,19.0 200,16.5 210,16.5 220,13.6 230,11.7 240,11.7 250,9.4 260,6.9 270,6.9 280,4.0 290,4.0"
+                />
+                <circle cx="290" cy="4" r="4" fill="currentColor" />
+              </svg>
+            </div>
+            <div style="--ink: #ff9959">
+              <h4>Maximalkraft links</h4>
+              <strong><span>30,9</span> <small>kg</small></strong
+              ><span>Start 26,1 kg · +18,4 %</span
+              ><svg
+                viewBox="-5 0 300 56"
+                preserveAspectRatio="none"
+                aria-hidden="true"
+              >
+                <defs>
+                  <linearGradient id="fill2" x2="0" y2="1">
+                    <stop stop-color="currentColor" stop-opacity=".32" />
+                    <stop
+                      offset="1"
+                      stop-color="currentColor"
+                      stop-opacity="0"
+                    />
+                  </linearGradient>
+                </defs>
+                <polygon
+                  fill="url(#fill2)"
+                  points="0,56 0,46.6 10,44.9 30,48.4 40,46.0 60,39.7 70,37.9 90,42.6 100,40.8 120,36.8 130,33.3 140,37.3 160,35.0 170,28.1 190,29.8 200,32.1 220,25.2 230,23.4 250,26.9 260,21.7 280,18.8 280,56"
+                />
+                <polyline
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="3"
+                  stroke-linejoin="round"
+                  points="0,46.6 10,44.9 30,48.4 40,46.0 60,39.7 70,37.9 90,42.6 100,40.8 120,36.8 130,33.3 140,37.3 160,35.0 170,28.1 190,29.8 200,32.1 220,25.2 230,23.4 250,26.9 260,21.7 280,18.8"
+                />
+                <circle cx="280" cy="18.8" r="4" fill="currentColor" />
+              </svg>
+            </div>
+            <div style="--ink: #78bdff">
+              <h4>Maximalkraft rechts</h4>
+              <strong><span>33,2</span> <small>kg</small></strong
+              ><span>Start 28,4 kg · +16,9 %</span
+              ><svg
+                viewBox="-5 0 300 56"
+                preserveAspectRatio="none"
+                aria-hidden="true"
+              >
+                <defs>
+                  <linearGradient id="fill3" x2="0" y2="1">
+                    <stop stop-color="currentColor" stop-opacity=".32" />
+                    <stop
+                      offset="1"
+                      stop-color="currentColor"
+                      stop-opacity="0"
+                    />
+                  </linearGradient>
+                </defs>
+                <polygon
+                  fill="url(#fill3)"
+                  points="0,56 0,33.3 10,28.6 30,31.5 40,27.5 60,29.2 70,22.8 90,25.2 100,27.5 120,19.9 130,17.0 140,20.5 160,18.8 170,21.1 190,13.0 200,15.9 220,11.8 230,9.5 250,13.6 260,7.2 280,5.4 280,56"
+                />
+                <polyline
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="3"
+                  stroke-linejoin="round"
+                  points="0,33.3 10,28.6 30,31.5 40,27.5 60,29.2 70,22.8 90,25.2 100,27.5 120,19.9 130,17.0 140,20.5 160,18.8 170,21.1 190,13.0 200,15.9 220,11.8 230,9.5 250,13.6 260,7.2 280,5.4"
+                />
+                <circle cx="280" cy="5.4" r="4" fill="currentColor" />
+              </svg>
+            </div>
+          </div>
+          <div class="studio-plots">
+            <button>
+              <img
+                src="studio-force.png"
+                alt="Griffkraft im Zeitverlauf – beide Hände gewinnen 4,8 kg"
+              /></button
+            ><button>
+              <img
+                src="studio-grip.png"
+                alt="Boxplot der Maximalkraft nach Griffart"
+              /></button
+            ><button>
+              <img
+                src="studio-impulse.png"
+                alt="Kraftimpuls pro Trainingstag"
+              /></button
+            ><button>
+              <img
+                src="studio-activity.png"
+                alt="Trainingskalender der letzten zwölf Wochen"
+              />
+            </button>
+          </div>
+          <p class="box-key">
+            Im Boxplot zeigt der Strich in jeder Box den Median. Die Box umfasst
+            die mittleren 50 % der Kraftwerte.
+          </p>
+          <div class="studio-note">
+            <span>Beispieldaten · Fingertraining</span
+            ><span>Erste Messung 22. Nov. · Letzte Messung 20. Dez. 2026</span>
+          </div>
+        </div>
+      </section>
+      <section class="section container" id="mehr">
+        <div class="section-head">
+          <div class="eyebrow" data-no-auto-translate>DynoForce Web App</div>
+          <h2>Was gibt es sonst noch?</h2>
+        </div>
+        <div class="features">
+          <a
+            class="card"
+            href="https://dynoforce.web.app/profile"
+            target="_blank"
+            rel="noopener"
+            ><h3><span>Mein Bereich</span><span aria-hidden="true">↗</span></h3>
+            <p>
+              Sieh dir deine Trainings, Spielstände und Battles an. Hier findest
+              du auch deine gespeicherten Workouts.
+            </p></a
+          ><a
+            class="card"
+            href="https://dynoforce.web.app/leaderboard"
+            target="_blank"
+            rel="noopener"
+            ><h3><span>Rangliste</span><span aria-hidden="true">↗</span></h3>
+            <p>
+              Vergleiche deine Bestleistungen mit der Community und sieh nach,
+              welchen Platz du in deinem Lieblingsspiel belegst.
+            </p></a
+          ><a
+            class="card"
+            href="https://dynoforce.web.app/calculator"
+            target="_blank"
+            rel="noopener"
+            ><h3>
+              <span>Kletterrechner</span><span aria-hidden="true">↗</span>
+            </h3>
+            <p>
+              Gib deine Kraftwerte und deine Trainingserfahrung ein. Der Rechner
+              schätzt dein Kletter- und Boulderniveau und zeigt einen möglichen
+              Trainingsschwerpunkt.
+            </p></a
+          ><a
+            class="card"
+            href="https://dynoforce.web.app/battle"
+            target="_blank"
+            rel="noopener"
+            ><h3><span>1v1 Battle</span><span aria-hidden="true">↗</span></h3>
+            <p>
+              Verfolge ein Duell direkt im Browser und sieh, wie sich der
+              Punktestand entwickelt.
+            </p></a
+          >
+        </div>
+      </section>
+    </main>
+    <dialog aria-labelledby="bigtitle">
+      <div class="cap">
+        <strong id="bigtitle"></strong><button id="close">Schliessen ×</button>
+      </div>
+      <div class="pic"><img id="big" alt="" /></div>
+    </dialog>
+    <script src="planner.js?v=20261221-en1"></script>
+
+    <footer class="site-footer container">
+      <div class="footer-clean">
+        <div>
+          <div class="footer-title">DynoForce</div>
+          <div class="footer-note" data-i18n="footer.note">
+            Präzise Kraftmessung mit intelligenter Software für alle, die
+            Training nachvollziehbar, strukturiert und messbar machen wollen.
+          </div>
+        </div>
+        <div>
+          <div class="footer-title" data-i18n="footer.platform">Plattform</div>
+          <div class="footer-list">
+            <a href="../app.html" data-i18n="nav.app">App</a>
+            <a href="../web-app/" class="planner-nav"
+              ><span data-no-auto-translate>Web App</span></a
+            >
+            <a
+              href="https://apps.apple.com/ch/app/dynoforce/id6759002748"
+              target="_blank"
+              rel="noreferrer noopener"
+              >App Store</a
+            >
+            <a
+              href="https://play.google.com/store/apps/details?id=com.dynoforce.app"
+              target="_blank"
+              rel="noreferrer noopener"
+              >Google Play</a
+            >
+            <a
+              href="https://dynoforce.web.app/leaderboard"
+              target="_blank"
+              rel="noreferrer noopener"
+              >Web App / Leaderboard</a
+            >
+            <a
+              href="https://download.dynoforce.ch"
+              target="_blank"
+              rel="noreferrer noopener"
+              data-i18n="footer.downloads"
+              >CAD &amp; Downloads</a
+            >
+            <a
+              href="https://dynoforce-wiki.web.app/#uebersicht"
+              target="_blank"
+              rel="noreferrer noopener"
+              data-i18n="footer.wiki"
+              >Wiki &amp; Ressourcen</a
+            >
+          </div>
+        </div>
+        <div>
+          <div class="footer-title" data-i18n="footer.navigation">
+            Navigation
+          </div>
+          <div class="footer-list">
+            <a href="../index.html" data-i18n="footer.home">Home</a>
+            <a href="../produkte.html" data-i18n="nav.products">Produkte</a>
+            <a href="../dynogrip.html">DynoGrip</a>
+            <a href="../dynopull.html">DynoPull</a>
+            <a href="../about.html" data-i18n="nav.about">About</a>
+            <a href="../contact.html" data-i18n="nav.contact">Kontakt</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="../script.js?v=20261221-en1"></script>
+  </body>
+</html>
