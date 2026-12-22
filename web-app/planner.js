@@ -46,13 +46,14 @@ dialog.onclick = (e) => {
 };
 
 function localImage(path) {
+  if (!path.includes("?") && !path.startsWith("studio-")) path += "?v=20261222";
   return document.documentElement.lang === "en"
     ? path.replace(".png", "-en.png")
     : path;
 }
 function updateImages() {
   document
-    .querySelectorAll(".hardware img, .visual img, .studio-view img, #shot")
+    .querySelectorAll(".hardware img, .visual img, .studio-view img, .showcase-image img, #shot")
     .forEach((img) => {
       const path = img.getAttribute("src").replace("-en.png", ".png");
       img.src = localImage(path);
