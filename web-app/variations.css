@@ -14,9 +14,10 @@
 #variationen :is(button,input) {font:inherit;font-weight:600;background:#19192e;color:white;border:0;border-radius:12px}
 #variationen button {cursor:pointer;min-height:44px;font-size:13px}
 #variationen .pair {display:grid;grid-template-columns:1fr 1fr;gap:7px;margin:10px 0 18px}
-#variationen button[aria-pressed] {border-radius:22px;border:1px solid transparent}
+#variationen .pair[role=group] {display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+#variationen button[aria-pressed] {max-width:100%;min-width:70px;min-height:0;padding:6px 9px;font-size:12px;line-height:16px;border-radius:999px}
 #variationen [aria-pressed=true] {color:#ff956c;background:#482f34}
-#variationen button[aria-pressed=true] {border-color:#ff7036}
+#variationen button[aria-pressed=true] {box-shadow:inset 0 0 0 1px #ff7036}
 #variationen input {display:block;text-align:center;width:110px;font-size:30px;margin:8px auto 20px;padding:10px;appearance:textfield}
 #variationen input::-webkit-inner-spin-button {appearance:none}
 #variationen button[type=submit] {background:#248040}
