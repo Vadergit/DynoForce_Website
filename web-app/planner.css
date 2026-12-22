@@ -430,11 +430,10 @@ body:has(dialog[open]) {
   pointer-events: none;
   z-index: 1;
 }
-.visual .sample-phone {
+.phone.sample-phone {
   position: relative;
   inset: auto;
   width: min(100%, 285px);
-  aspect-ratio: 1/2.04;
   padding: 0;
   background: #1a1a2e;
   border: 6px solid #101013;

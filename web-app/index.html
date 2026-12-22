@@ -11,9 +11,9 @@
     <link rel="stylesheet" href="../styles.css?v=20261016-video-edge-fix" />
     <link rel="icon" href="../favicon.png" type="image/png" />
     <link rel="shortcut icon" href="../favicon.png" type="image/png" />
-    <link rel="stylesheet" href="planner.css?v=20261221-en1" />
-    <link rel="stylesheet" href="../integration.css?v=20261221-en1" />
-    <link rel="stylesheet" href="variations.css?v=3" />
+    <link rel="stylesheet" href="planner.css?v=phone2" />
+    <link rel="stylesheet" href="../integration.css?v=phone2" />
+    <link rel="stylesheet" href="variations.css?v=4" />
   </head>
   <body>
     <header class="site-header">
@@ -249,28 +249,30 @@
             <small data-copy="10"></small>
           </div>
           <div class="sample">
-            <form autocomplete="off">
-              <span aria-hidden="true" style="font-size:30px">🏋️</span>
-              <h3 data-copy="4">Klimmzug</h3>
-              <b data-copy="9"></b>
-              <div class="entry">
-                <b id="variant-label" data-copy="5">Variation</b>
-                <div class="pair" role="group" aria-labelledby="variant-label">
-                  <button type="button" aria-pressed="false">Pull-up</button>
-                  <button type="button" aria-pressed="true">Chin-up</button>
-                  <button type="button" aria-pressed="false" data-copy="11">One Arm links</button>
-                  <button type="button" aria-pressed="false" data-copy="12">One Arm rechts</button>
+            <div class="phone sample-phone">
+              <form autocomplete="off">
+                <span aria-hidden="true" style="font-size:30px">🏋️</span>
+                <h3 data-copy="4">Klimmzug</h3>
+                <b data-copy="9"></b>
+                <div class="entry">
+                  <b id="variant-label" data-copy="5">Variation</b>
+                  <div class="pair" role="group" aria-labelledby="variant-label">
+                    <button type="button" aria-pressed="false">Pull-up</button>
+                    <button type="button" aria-pressed="true">Chin-up</button>
+                    <button type="button" aria-pressed="false" data-copy="11">One Arm links</button>
+                    <button type="button" aria-pressed="false" data-copy="12">One Arm rechts</button>
+                  </div>
+                  <label><span data-copy="6">Wiederholungen</span>
+                    <input type="number" min="1" required value="10" inputmode="numeric">
+                  </label>
+                  <div class="pair">
+                    <button type="reset" data-copy="7">Zurücksetzen</button>
+                    <button type="submit" data-copy="8">Speichern</button>
+                  </div>
+                  <output aria-live="polite"></output>
                 </div>
-                <label><span data-copy="6">Wiederholungen</span>
-                  <input type="number" min="1" required value="10" inputmode="numeric">
-                </label>
-                <div class="pair">
-                  <button type="reset" data-copy="7">Zurücksetzen</button>
-                  <button type="submit" data-copy="8">Speichern</button>
-                </div>
-                <output aria-live="polite"></output>
-              </div>
-            </form>
+              </form>
+            </div>
           </div>
         </div>
       </section>

@@ -4,9 +4,9 @@
 #variationen .copy {margin:16px 0}
 #variationen small {color:#666670;font-size:13px}
 #variationen .sample {background:linear-gradient(145deg,#f6f8fb,#e2e8f2);padding:36px 0;display:grid;place-items:center;min-width:0}
-#variationen form {box-sizing:border-box;width:min(290px,94%);background:#1a1a30;border:6px solid #101013;box-shadow:0 0 0 2px #929293,0 20px 30px #0c1e4033;border-radius:46px;text-align:center;padding:15px 12px;color:white;font-size:14px}
-#variationen form:before,#variationen form:after {content:"";display:block;margin:0 auto 18px;width:89px;height:23px;border-radius:20px;background:black}
-#variationen form:after {width:93px;height:4px;background:#ddd;margin:18px auto 0}
+#variationen form {position:absolute;inset:8% 0 5%;display:flex;flex-direction:column;align-items:center;overflow-y:auto;scrollbar-width:none;text-align:center;color:white;font-size:14px}
+#variationen form > :first-child {margin-top:auto}
+#variationen form > .entry {width:94%;margin-bottom:auto}
 #variationen h3 {font-size:18px;letter-spacing:-.04em;margin:6px 0;color:white}
 #variationen .entry {max-width:210px;margin:18px auto;background:#2c2c46;padding:15px 8px 8px;border-radius:16px;box-sizing:border-box}
 #variationen label,#variationen b {font-size:11px;font-weight:500;color:#c4c4d2}

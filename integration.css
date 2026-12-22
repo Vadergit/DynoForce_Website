@@ -51,6 +51,8 @@
   border-radius: 0 0 7% 7% /0 0 100% 100%;
 }
 .phone {
+  box-sizing: border-box;
+  aspect-ratio: 1 / 2.04;
   background: #111114;
   border-radius: 17% / 8%;
   padding: 0.55%;
@@ -65,7 +67,8 @@
   right: 0%;
 }
 .hardware .phone img {
-  aspect-ratio: 368/776;
+  display: block;
+  height: 100%;
   object-fit: cover;
   object-position: top;
   width: 100%;
