@@ -13,6 +13,7 @@
     <link rel="shortcut icon" href="../favicon.png" type="image/png" />
     <link rel="stylesheet" href="planner.css?v=20261221-en1" />
     <link rel="stylesheet" href="../integration.css?v=20261221-en1" />
+    <link rel="stylesheet" href="variations.css" />
   </head>
   <body>
     <header class="site-header">
@@ -238,6 +239,40 @@
           </div>
         </div>
       </section>
+      <section class="section container" id="variationen" data-no-auto-translate>
+        <div class="showcase">
+          <div class="showcase-copy">
+            <div class="eyebrow" data-copy="0">Variationen im Trainingsplaner</div>
+            <h2 data-copy="1">Eine Übung. Viele Varianten.</h2>
+            <p class="copy" data-copy="2">Lege «Klimmzug» einmal an und benenne deine Varianten selbst. Beim Pull-up zeigen die Handflächen von dir weg, beim Chin-up zu dir.</p>
+            <p class="copy" data-copy="3"></p>
+            <small data-copy="10"></small>
+          </div>
+          <div class="sample">
+            <form autocomplete="off">
+              <span aria-hidden="true" style="font-size:30px">🏋️</span>
+              <h3 data-copy="4">Klimmzug</h3>
+              <b data-copy="9"></b>
+              <div class="entry">
+                <b id="variant-label" data-copy="5">Variation</b>
+                <div class="pair" role="group" aria-labelledby="variant-label">
+                  <button type="button" aria-pressed="false">Pull-up</button>
+                  <button type="button" aria-pressed="true">Chin-up</button>
+                </div>
+                <label><span data-copy="6">Wiederholungen</span>
+                  <input type="number" min="1" required value="10" inputmode="numeric">
+                </label>
+                <div class="pair">
+                  <button type="reset" data-copy="7">Zurücksetzen</button>
+                  <button type="submit" data-copy="8">Speichern</button>
+                </div>
+                <output aria-live="polite"></output>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
       <section class="closing section container" id="app">
         <div class="showcase">
           <div class="showcase-image">
@@ -556,5 +591,6 @@
     </footer>
 
     <script src="../script.js?v=20261221-open"></script>
+    <script src="variations.js"></script>
   </body>
 </html>

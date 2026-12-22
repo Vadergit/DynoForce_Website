@@ -1,0 +1,27 @@
+#variationen .showcase {display:grid;grid-template-columns:1fr 1fr;align-items:stretch}
+#variationen .showcase-copy {align-self:center;width:auto;padding:10%;display:block}
+#variationen h2 {font-size:clamp(36px,4.6vw,64px);line-height:1.04;letter-spacing:-.05em;margin:18px 0 24px}
+#variationen .copy {margin:16px 0}
+#variationen small {color:#666670;font-size:13px}
+#variationen .sample {background:linear-gradient(145deg,#f6f8fb,#e2e8f2);padding:36px 0;display:grid;place-items:center;min-width:0}
+#variationen form {box-sizing:border-box;width:min(290px,94%);background:#1a1a30;border:6px solid #101013;box-shadow:0 0 0 2px #929293,0 20px 30px #0c1e4033;border-radius:46px;text-align:center;padding:15px 12px;color:white;font-size:14px}
+#variationen form:before,#variationen form:after {content:"";display:block;margin:0 auto 18px;width:89px;height:23px;border-radius:20px;background:black}
+#variationen form:after {width:93px;height:4px;background:#ddd;margin:18px auto 0}
+#variationen h3 {font-size:22px;letter-spacing:-.04em;margin:6px 0;color:white}
+#variationen .entry {margin:18px 0;background:#2c2c46;padding:18px 10px 10px;border-radius:20px}
+#variationen label,#variationen b {font-size:13px;font-weight:500;color:#c4c4d2}
+#variationen b {letter-spacing:.07em;font-size:11px;text-transform:uppercase}
+#variationen :is(button,input) {font:inherit;font-weight:600;background:#19192e;color:white;border:0;border-radius:12px}
+#variationen button {cursor:pointer;min-height:44px;font-size:13px}
+#variationen .pair {display:grid;grid-template-columns:1fr 1fr;gap:7px;margin:10px 0 18px}
+#variationen button[aria-pressed] {border-radius:22px;border:1px solid transparent}
+#variationen [aria-pressed=true] {color:#ff956c;background:#482f34}
+#variationen button[aria-pressed=true] {border-color:#ff7036}
+#variationen input {display:block;text-align:center;width:110px;font-size:30px;margin:8px auto 20px;padding:10px;appearance:textfield}
+#variationen input::-webkit-inner-spin-button {appearance:none}
+#variationen button[type=submit] {background:#248040}
+#variationen output {display:block;color:#9be8b3;font-size:13px;min-height:20px}
+@media(max-width:760px){
+  #variationen .showcase {grid-template-columns:100%}
+  #variationen .showcase-copy {padding:8%}
+}
