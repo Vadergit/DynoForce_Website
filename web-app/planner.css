@@ -206,10 +206,14 @@ dialog :focus-visible {
 .closing .showcase-image {
   padding: 42px;
 }
-.closing .showcase-image img {
-  width: min(76%, 240px) !important;
-  border-radius: 26px;
-  box-shadow: var(--shadow-soft);
+.closing .sample-phone img {
+  position: absolute;
+  inset: 8% 0 5%;
+  width: 100% !important;
+  height: 87% !important;
+  object-fit: contain !important;
+  border-radius: 0;
+  box-shadow: none;
 }
 .closing h2 {
   font-size: clamp(34px, 3.8vw, 52px);
@@ -378,9 +382,6 @@ body:has(dialog[open]) {
   .closing .showcase-image {
     order: 2;
     padding: 28px;
-  }
-  .closing .showcase-image img {
-    width: 180px !important;
   }
   .closing .showcase-copy {
     padding: 28px 24px;
@@ -664,4 +665,12 @@ body:has(dialog[open]) {
 .profile-guide dd { margin: 0; color: var(--muted) }
 .profile-guide dd + dt { margin-top: 12px }
 .profile-links { display: flex; flex-wrap: wrap; align-items: center; gap: 16px }
-.closing .showcase-image img { width: min(100%, 410px) !important; height: auto }
+
+/* Keep WebKit from adding the vertical padding to the phone's aspect ratio. */
+.planner .hardware .phone { padding: 0 }
+.planner .hardware .phone img {
+  position: absolute;
+  inset: 1.23% 2.5%;
+  width: 95%;
+  height: 97.54%;
+}
