@@ -653,3 +653,15 @@ body:has(dialog[open]) {
     margin: 10px 0 0;
   }
 }
+
+.profile-guide {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  line-height: 1.55;
+}
+.profile-guide dt { font-weight: 700; font-size: 1.1rem }
+.profile-guide dd { margin: 0; color: var(--muted) }
+.profile-guide dd + dt { margin-top: 12px }
+.profile-links { display: flex; flex-wrap: wrap; align-items: center; gap: 16px }
+.closing .showcase-image img { width: min(100%, 410px) !important; height: auto }

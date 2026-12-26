@@ -3,15 +3,15 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>DynoForce Web App | Trainingsplaner und Analyse Studio</title>
+    <title>DynoForce Web App | Workouts, Kalender und Analyse Studio</title>
     <meta
       name="description"
-      content="Entdecke Trainingsplaner, Analyse Studio, Ranglisten und Kletterrechner in der DynoForce Web App."
+      content="Erstelle Workouts, plane deine Woche im Kalender und verfolge deine Fortschritte im Trainingsverlauf und im Analyse Studio."
     />
     <link rel="stylesheet" href="../styles.css?v=20261016-video-edge-fix" />
     <link rel="icon" href="../favicon.png" type="image/png" />
     <link rel="shortcut icon" href="../favicon.png" type="image/png" />
-    <link rel="stylesheet" href="planner.css?v=phone2" />
+    <link rel="stylesheet" href="planner.css?v=20261226-nav" />
     <link rel="stylesheet" href="../integration.css?v=phone2" />
     <link rel="stylesheet" href="variations.css?v=4" />
   </head>
@@ -38,14 +38,11 @@
       <section class="hero container">
         <div class="eyebrow" data-no-auto-translate>DynoForce Web App</div>
         <h1>Training planen.<br />Fortschritt verstehen.</h1>
-        <p class="lead">
-          Stell am Computer dein Workout zusammen, trainiere mit der App und
-          vergleiche im Analyse Studio, wie sich deine Kraft und Ausdauer
-          entwickeln.
-        </p>
+        <p class="lead" data-i18n="plan.lead">Erstelle deine Workouts, plane sie im Kalender und verfolge im Analyse Studio, wie sich deine Kraft und Ausdauer entwickeln.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="https://dynoforce.web.app/profile" target="_blank" rel="noopener noreferrer" data-i18n="web.open">Web App öffnen ↗</a>
-          <a class="btn btn-secondary" href="#beispiele">Trainingsplaner</a>
+          <a class="btn btn-secondary" href="#beispiele" data-i18n="nav.planner">Meine Workouts</a>
+          <a class="btn btn-secondary" href="#app" data-i18n="plan.calendar">Kalender</a>
           <a class="btn btn-secondary" href="#analyse">Analyse Studio</a>
           <a class="link-arrow" href="#mehr">Weitere Funktionen ↓</a>
         </div>
@@ -70,7 +67,7 @@
       </section>
       <section class="section container" id="beispiele">
         <div class="section-head">
-          <div class="eyebrow">Trainingsplaner</div>
+          <div class="eyebrow" data-i18n="nav.planner">Meine Workouts</div>
           <h2>Mit Gerät, ohne Gerät<br />oder beides zusammen.</h2>
           <p>
             So könnten deine Trainings aussehen. Übungen, Reihenfolge, Intensität und Pausen legst du selbst fest.
@@ -242,7 +239,7 @@
       <section class="section container" id="variationen" data-no-auto-translate>
         <div class="showcase">
           <div class="showcase-copy">
-            <div class="eyebrow" data-copy="0">Variationen im Trainingsplaner</div>
+            <div class="eyebrow" data-copy="0">Übungsvarianten</div>
             <h2 data-copy="1">Eine Übung. Viele Varianten.</h2>
             <p class="copy" data-copy="2">Lege «Klimmzug» einmal an und gib deinen Varianten eigene Namen. Beim Training wählst du für jeden Satz die passende Variante aus.</p>
             <p class="copy" data-copy="3"></p>
@@ -280,29 +277,24 @@
       <section class="closing section container" id="app">
         <div class="showcase">
           <div class="showcase-image">
-            <img
-              src="app-training.png?v=20261222"
-              width="1206"
-              height="2622"
-              loading="lazy"
-              alt="Der Bereich Training in der DynoForce App"
-            />
+            <img src="calendar.png" loading="lazy" width="924" height="1404"
+              data-i18n-attr="alt:plan.example" alt="Beispielwoche mit geplanten Workouts und Wochenziel" />
           </div>
           <div class="showcase-copy">
-            <div class="eyebrow">DynoForce Web App</div>
-            <h2>Wo finde ich den Trainingsplaner?</h2>
-            <p class="copy">
-              Gehe in DynoForce Web zu «Mein
-              Bereich» und wähle «Trainingsplaner». Dort kannst du deine
-              Workouts erstellen, bearbeiten und speichern.
-            </p>
-            <a
-              class="btn btn-primary"
-              href="https://dynoforce.web.app/profile"
-              target="_blank"
-              rel="noopener"
-              >Zu meinem Bereich</a
-            >
+            <div class="eyebrow" data-no-auto-translate>DynoForce Web App</div>
+            <h2 data-i18n="plan.area">Mein Bereich</h2>
+            <dl class="profile-guide">
+              <dt data-i18n="plan.calendar">Kalender</dt>
+              <dd data-i18n="plan.week">Plane einzelne Workouts oder ganze Ordner. In der Wochenansicht siehst du, was ansteht und wie viel dir zum Wochenziel fehlt.</dd>
+              <dt data-i18n="plan.history">Trainingsverlauf</dt>
+              <dd data-i18n="plan.past">Sieh dir deine absolvierten Trainings an. Auch spontane Einheiten findest du hier.</dd>
+              <dt data-i18n="nav.planner">Meine Workouts</dt>
+              <dd data-i18n="plan.build">Erstelle Workouts aus Übungen und Pausen. Bearbeite sie später oder ordne sie in Ordnern.</dd>
+            </dl>
+            <div class="profile-links">
+              <a class="btn btn-primary" href="https://dynoforce.web.app/profile?tab=calendar" target="_blank" rel="noopener noreferrer" data-i18n="plan.open">Kalender öffnen ↗</a>
+              <a class="link-arrow" href="https://dynoforce.web.app/profile?tab=workouts" target="_blank" rel="noopener noreferrer" data-i18n="plan.workouts">Meine Workouts öffnen ↗</a>
+            </div>
           </div>
         </div>
       </section>
@@ -453,7 +445,7 @@
             ><button>
               <img
                 src="studio-activity.png"
-                alt="Trainingskalender der letzten zwölf Wochen"
+                alt="Trainingsaktivität der letzten zwölf Wochen"
               />
             </button>
           </div>
@@ -478,7 +470,7 @@
             href="https://dynoforce.web.app/profile"
             target="_blank"
             rel="noopener"
-            ><h3><span>Mein Bereich</span><span aria-hidden="true">↗</span></h3>
+            ><h3><span data-i18n="plan.area">Mein Bereich</span><span aria-hidden="true">↗</span></h3>
             <p>
               Sieh dir deine Trainings, Spielstände und Battles an. Hier findest
               du auch deine gespeicherten Workouts.
@@ -526,7 +518,7 @@
       </div>
       <div class="pic"><img id="big" alt="" /></div>
     </dialog>
-    <script src="planner.js?v=20261222"></script>
+    <script src="planner.js?v=20261226-nav"></script>
 
     <footer class="site-footer container">
       <div class="footer-clean">
@@ -594,7 +586,7 @@
       </div>
     </footer>
 
-    <script src="../script.js?v=20261221-open"></script>
-    <script src="variations.js?v=4"></script>
+    <script src="../script.js?v=20261226-nav"></script>
+    <script src="variations.js?v=20261226-nav"></script>
   </body>
 </html>

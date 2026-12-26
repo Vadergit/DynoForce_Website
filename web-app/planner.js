@@ -46,7 +46,7 @@ dialog.onclick = (e) => {
 };
 
 function localImage(path) {
-  if (!path.includes("?") && !path.startsWith("studio-")) path += "?v=20261222";
+  if (!path.includes("?") && !path.startsWith("studio-")) path += "?v=20261226-nav";
   return document.documentElement.lang === "en"
     ? path.replace(".png", "-en.png")
     : path;
@@ -81,12 +81,9 @@ document.querySelectorAll(".screen").forEach((screen) => {
 window.plannerEnglish = {
   "Training planen.": "Plan your workouts.",
   "Fortschritt verstehen.": "Track your progress.",
-  "Stell am Computer dein Workout zusammen, trainiere mit der App und vergleiche im Analyse Studio, wie sich deine Kraft und Ausdauer entwickeln.":
-    "Build your workout on your computer, train with the app and see how your strength and endurance change over time in Analytics Studio.",
-  Trainingsplaner: "Workout planner",
   "Weitere Funktionen ↓": "More features ↓",
   "Was gibt es sonst noch?": "What else can you do?",
-  "Mein Bereich": "My area",
+  "Mein Bereich": "My Profile",
   "Sieh dir deine Trainings, Spielstände und Battles an. Hier findest du auch deine gespeicherten Workouts.":
     "Review your training history, game scores and battles, and find your saved workouts.",
   Rangliste: "Leaderboard",
@@ -120,8 +117,8 @@ window.plannerEnglish = {
   "Boxplot der Maximalkraft nach Griffart":
     "Box plot of peak force by grip type",
   "Kraftimpuls pro Trainingstag": "Impulse per training day",
-  "Trainingskalender der letzten zwölf Wochen":
-    "Training calendar for the last twelve weeks",
+  "Trainingsaktivität der letzten zwölf Wochen":
+    "Training activity over the last twelve weeks",
   "Im Boxplot zeigt der Strich in jeder Box den Median. Die Box umfasst die mittleren 50 % der Kraftwerte.":
     "In the box plot, the line inside each box marks the median. The box spans the middle 50% of force readings.",
   "Beispieldaten · Fingertraining": "Sample data · Finger training",
@@ -168,7 +165,6 @@ window.plannerEnglish = {
     "Set the order from the first measurement to the final set. Each exercise and rest gets its own block.",
   "In der Boulderhalle findest du acht Workouts, vom Aufwärmen bis zum Ausklang. Dupliziere «Bouldern & Kraft», um für die nächste Einheit nur die Intervalle zu ändern.":
     "The bouldering gym category holds eight workouts, from warm-up to cool-down. Duplicate “Bouldering & strength” to change just the intervals for your next session.",
-  "DynoForce Trainingsplaner": "DynoForce workout planner",
   "Am PC planen.": "Plan on your computer.",
   "In der App trainieren.": "Train in the app.",
   "Stell dein Training am Computer zusammen. Kombiniere Kraftmessungen mit eigenen Übungen und Pausen oder plane eine ganze Einheit ohne Messgerät.":
@@ -194,10 +190,6 @@ window.plannerEnglish = {
   Trainingsübersicht: "Workout library",
   "Vergrössern ↗": "Enlarge ↗",
   "DynoForce Web App": "DynoForce Web App",
-  "Wo finde ich den Trainingsplaner?": "Where can I find the workout planner?",
-  "Gehe in DynoForce Web zu «Mein Bereich» und wähle «Trainingsplaner». Dort kannst du deine Workouts erstellen, bearbeiten und speichern.":
-    "In DynoForce Web, open “My area” and select “Workout planner” to create, edit and save workouts.",
-  "Zu meinem Bereich": "Go to my area",
   "Schliessen ×": "Close ×",
   "Bouldern & Kraft im Webeditor mit zwölf Trainingsblöcken":
     "Bouldering & strength in the web editor with twelve blocks",

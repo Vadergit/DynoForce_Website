@@ -76,15 +76,15 @@
       <div class="gallery-phone"><img src="images/app-live.png" alt="Live-Ansicht der DynoForce App mit aktueller Kraft und Verlauf" /></div>
       <div class="gallery-phone"><img src="images/app-training.png" alt="Trainingsbereich der DynoForce App mit verschiedenen Trainingsmodi" /></div>
       <div class="gallery-phone"><img src="images/app-games.png" alt="Games-Bereich mit SkyBounce, Bridge Run, Feather Fury und Hungry Chameleon" /></div>
-      <div class="gallery-phone"><img src="images/app-log-calendar.png" alt="Kalenderansicht der Logdaten und Trainingshistorie" /></div>
+      <div class="gallery-phone"><img src="images/app-week.png" alt="Geplante Workouts und Wochenziel im Kalender" /></div>
     </div>
   </div>
 </section>
 
 <section class="section container" id="planen">
 <div class="showcase planner-intro">
-<div class="showcase-copy"><div class="eyebrow"><span data-i18n="nav.planner">Trainingsplaner</span></div><h2 data-i18n="planner.title">Am PC planen. In der App trainieren.</h2><p class="copy" data-i18n="planner.intro">Kombiniere Griffkraftmessungen mit Klimmzügen, Halteübungen und Pausen. Im Blockeditor legst du den Ablauf fest – mit DynoGrip, ohne Gerät oder beides in einem Training.</p><a class="link-arrow" href="web-app/#beispiele" data-i18n="planner.link">Trainingsplaner entdecken →</a></div>
-<a class="hardware" href="web-app/#beispiele" aria-label="Trainingsplaner">
+<div class="showcase-copy"><div class="eyebrow"><span data-i18n="nav.planner">Meine Workouts</span></div><h2 data-i18n="planner.title">Am PC planen. In der App trainieren.</h2><p class="copy" data-i18n="planner.intro">Kombiniere Griffkraftmessungen mit Klimmzügen, Halteübungen und Pausen. Im Blockeditor legst du den Ablauf fest – mit DynoGrip, ohne Gerät oder beides in einem Training.</p><a class="link-arrow" href="web-app/#beispiele" data-i18n="planner.link">«Meine Workouts» entdecken →</a></div>
+<a class="hardware" href="web-app/#beispiele" aria-label="Meine Workouts" data-i18n-attr="aria-label:nav.planner">
 <div class="laptop"><img src="web-app/bloecke.png" alt="Blockeditor" /></div><div class="deck"></div>
 <div class="phone"><img src="web-app/plan2.png" alt="App" /></div></a></div></section>
 <script>
@@ -198,21 +198,21 @@ new MutationObserver(updatePlannerPreview).observe(document.documentElement,{att
 <section class="section container" id="verlauf">
   <div class="showcase">
     <div class="showcase-grid">
-      <div class="showcase-image"><img src="images/app-log-day.png" alt="Tagesansicht der Logdaten mit einzelnen Sessions und Tags" /></div>
+      <div class="showcase-image"><img src="images/app-routine.png" alt="Geöffneter Trainingsordner mit fünf einzeln startbaren Workouts" /></div>
       <div class="showcase-copy">
         <div>
-          <div class="eyebrow">Logviewer und Verlauf</div>
-          <h2 data-i18n="log.0">Dein Training im Verlauf.</h2>
-          <p class="copy" data-i18n="log.1">Im Log der App findest du jede Einheit. Im Analyse Studio der Web App vergleichst du deine synchronisierten Trainings über Wochen und Monate.</p>
+          <div class="eyebrow" data-i18n="log.label">Kalender und Verlauf</div>
+          <h2 data-i18n="log.0">Deine Trainingswoche.</h2>
+          <p class="copy" data-i18n="log.1">Im Kalender der App siehst du deine geplanten Trainings. Unter «Verlauf» findest du alle absolvierten Einheiten und Spiele.</p>
         </div>
         <div class="stack">
           <div>
             <strong>Kalenderansicht</strong>
-            <p>Zeigt sofort, an welchen Tagen trainiert wurde und wie regelmässig die Nutzung war.</p>
+            <p>Wechsle zwischen Woche und Monat. Ein Häkchen zeigt dir, welche Termine du schon abgeschlossen hast.</p>
           </div>
           <div>
-            <strong>Tagesansicht</strong>
-            <p>Zeigt einzelne Einträge mit Tags wie Grip, Pull, Push oder Spiel und macht die reale Nutzung nachvollziehbar.</p>
+            <strong>Direkt aus dem Ordner starten</strong>
+            <p>Öffne den heutigen Termin und tippe auf das Workout, mit dem du beginnen möchtest. Du bestimmst die Reihenfolge.</p>
           </div>
           <div>
             <strong data-i18n="log.2">Analyse Studio</strong>
@@ -280,6 +280,6 @@ new MutationObserver(updatePlannerPreview).observe(document.documentElement,{att
   </div>
 </footer >
 
-<script src="script.js?v=20261221-open"></script>
+<script src="script.js?v=20261226-nav"></script>
 </body >
 </html >
